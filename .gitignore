@@ -1,0 +1,10 @@
+# Local server runtime data — never commit
+.profiles/
+.cache/
+.env
+server.log
+__pycache__/
+*.pyc
+
+# Local API keys — machine-only, never published
+config.local.json
